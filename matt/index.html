@@ -1,0 +1,634 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portafolio académico de Matías Gonzales - Programación Web I">
+    <title>Matías Gonzales | Portafolio Web I</title>
+
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../assets/css/portafolio.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg site-nav sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="../index.html">
+            <span class="brand-mark">✳</span> WEB I / PORTAFOLIO
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir navegación">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto gap-lg-3">
+                <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="../bismarck/index.html">Bismarck</a></li>
+                <li class="nav-item"><a class="nav-link active" href="index.html">Matías</a></li>
+                <li class="nav-item">
+                    <a class="nav-link" href="https://github.com/bismarcktarabillo2-spec/portafolio-web-desarrollo-web-i-2026" target="_blank" rel="noopener">Repositorio</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-7">
+                <span class="eyebrow">Portafolio individual · Gestión 2-2026</span>
+                <h1>Matías <em>Gonzales.</em></h1>
+                <p>
+                    Este portafolio reúne las actividades, investigaciones,
+                    prácticas y proyectos desarrollados durante la asignatura
+                    Programación Web I.
+                </p>
+
+                <div class="d-flex flex-wrap gap-3 mt-4">
+                    <a class="btn btn-accent" href="#trabajos">Explorar trabajos</a>
+                    <a class="btn btn-outline-light-custom" href="https://github.com/bismarcktarabillo2-spec/portafolio-web-desarrollo-web-i-2026" target="_blank" rel="noopener">Ver repositorio</a>
+                </div>
+
+                <nav class="unit-nav" aria-label="Navegación por unidades">
+                    <a href="#unidad-html">HTML y CSS</a>
+                    <a href="#unidad-bootstrap">Bootstrap</a>
+                    <a href="#unidad-js">JavaScript</a>
+                    <a href="#unidad-investigaciones">Investigaciones</a>
+                    <a href="#unidad-informes">Informes</a>
+                    <a href="#unidad-proyectos">Proyectos</a>
+                </nav>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="hero-graphic">
+                    <div class="graphic-top">
+                        <span>MI PORTAFOLIO</span>
+                        <span>2026</span>
+                    </div>
+
+                    <div class="graphic-code">
+                        <div><b>&lt;html&gt;</b></div>
+                        <div>&nbsp;&nbsp;&lt;body&gt;</div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;<b>aprendizaje</b> = "constante";</div>
+                        <div>&nbsp;&nbsp;&lt;/body&gt;</div>
+                        <div><b>&lt;/html&gt;</b></div>
+                    </div>
+
+                    <div class="graphic-top">
+                        <span>HTML · CSS · JS</span>
+                        <span>UNIVALLE</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+<section class="section" id="trabajos">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="eyebrow">Mi aprendizaje</span>
+            <h2>Trabajos realizados.</h2>
+            <p>Actividades, documentos y proyectos organizados por áreas de aprendizaje.</p>
+        </div>
+
+        <!-- 01 HTML Y CSS -->
+        <section id="unidad-html" class="mb-5">
+            <div class="section-heading">
+                <span class="eyebrow">01 · Fundamentos web</span>
+                <h2>HTML y CSS</h2>
+                <p>Prácticas de estructura, contenido, diseño y presentación de páginas web.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <iframe src="./trabajos/html-css/paginademi/paginademi.html" title="Vista previa de mi primera página web" loading="lazy"></iframe>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">HTML</span>
+                                <span class="tag">Página personal</span>
+                            </div>
+                            <h3>Mi primera página web</h3>
+                            <p>Práctica de fundamentos HTML y creación de una página personal.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/html-css/paginademi/paginademi.html" target="_blank" rel="noopener">Abrir página completa</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <iframe src="./trabajos/html-css/html.html" title="Vista previa de cajas y posicionamiento" loading="lazy"></iframe>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                            </div>
+                            <h3>Cajas y posicionamiento</h3>
+                            <p>Ejercicios sobre estructura, cajas, márgenes y posicionamiento.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/html-css/html.html" target="_blank" rel="noopener">Abrir actividad</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <iframe src="./trabajos/html-css/tablasfomularios.html" title="Vista previa de tablas y formularios" loading="lazy"></iframe>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">HTML</span>
+                            </div>
+                            <h3>Tablas y formularios</h3>
+                            <p>Práctica de creación de tablas y formularios en HTML.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/html-css/tablasfomularios.html" target="_blank" rel="noopener">Abrir actividad</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <iframe src="./trabajos/html-css/practicacss.html" title="Vista previa de práctica CSS" loading="lazy"></iframe>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">CSS</span>
+                            </div>
+                            <h3>Práctica CSS</h3>
+                            <p>Aplicación de reglas y selectores para dar estilo a páginas web.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/html-css/practicacss.html" target="_blank" rel="noopener">Abrir actividad</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <iframe src="./trabajos/html-css/Investigacion_CSS_HTML/ejemplo.html" title="Vista previa del ejemplo práctico de HTML y CSS" loading="lazy"></iframe>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                            </div>
+                            <h3>Investigación HTML y CSS</h3>
+                            <p>Investigación acompañada de un ejemplo práctico de desarrollo web.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/html-css/Investigacion_CSS_HTML/ejemplo.html" target="_blank" rel="noopener">Ver ejemplo</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 02 BOOTSTRAP -->
+        <section id="unidad-bootstrap" class="section-tint rounded-4 p-4 p-lg-5 mb-5">
+            <div class="section-heading">
+                <span class="eyebrow">02 · Framework</span>
+                <h2>Bootstrap</h2>
+                <p>Uso de componentes y herramientas para construir interfaces adaptables.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <iframe src="./trabajos/bootstrap/bootstrap.html" title="Vista previa de práctica Bootstrap" loading="lazy"></iframe>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">Bootstrap</span>
+                                <span class="tag">Práctica</span>
+                            </div>
+                            <h3>Práctica Bootstrap</h3>
+                            <p>Uso de componentes y herramientas del framework Bootstrap.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/bootstrap/bootstrap.html" target="_blank" rel="noopener">Abrir actividad</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <iframe src="./trabajos/bootstrap/Infograf%C3%ADa%20Bootstrap%205.pdf#toolbar=0&navpanes=0" title="Vista previa de infografía Bootstrap 5" loading="lazy"></iframe>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">Bootstrap 5</span>
+                                <span class="tag">Infografía</span>
+                            </div>
+                            <h3>Infografía Bootstrap 5</h3>
+                            <p>Material visual sobre el uso de Bootstrap.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/bootstrap/Infograf%C3%ADa%20Bootstrap%205.pdf" target="_blank" rel="noopener">Ver PDF</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 03 JAVASCRIPT -->
+        <section id="unidad-js" class="mb-5">
+            <div class="section-heading">
+                <span class="eyebrow">03 · Interactividad</span>
+                <h2>JavaScript y DOM</h2>
+                <p>Actividades relacionadas con la selección y manipulación de elementos HTML.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <iframe src="./trabajos/javascript/U4%20-%20Selectores%20en%20JS/index.html" title="Vista previa de Selectores en JavaScript" loading="lazy"></iframe>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">DOM</span>
+                            </div>
+                            <h3>Selectores en JavaScript</h3>
+                            <p>Práctica de selección y manipulación de elementos del DOM.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/javascript/U4%20-%20Selectores%20en%20JS/index.html" target="_blank" rel="noopener">Abrir actividad</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <iframe src="./trabajos/javascript/INFORME%20SELECTORES%20JS.pdf#toolbar=0&navpanes=0" title="Vista previa del informe de selectores JS" loading="lazy"></iframe>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">Investigación</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                            <h3>Informe de selectores JS</h3>
+                            <p>Documento de investigación sobre selectores en JavaScript.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/javascript/INFORME%20SELECTORES%20JS.pdf" target="_blank" rel="noopener">Ver PDF</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <iframe src="./trabajos/javascript/Doc1.pdf#toolbar=0&navpanes=0" title="Vista previa de evidencias de instalación y configuración" loading="lazy"></iframe>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">Evidencias</span>
+                                <span class="tag">Herramientas</span>
+                            </div>
+                            <h3>Instalación y configuración</h3>
+                            <p>Evidencias de configuración de herramientas para trabajar con DOM.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/javascript/Doc1.pdf" target="_blank" rel="noopener">Evidencia 1</a>
+                                <a href="./trabajos/javascript/Doc2.pdf" target="_blank" rel="noopener">Evidencia 2</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 04 INVESTIGACIONES -->
+        <section id="unidad-investigaciones" class="mb-5">
+            <div class="section-heading">
+                <span class="eyebrow">04 · Consulta y análisis</span>
+                <h2>Investigaciones</h2>
+                <p>Documentos de investigación elaborados durante la asignatura.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <div class="project-placeholder">
+                                <div>
+                                    <span class="eyebrow">INVESTIGACIÓN 01</span><br>
+                                    HTML y CSS
+                                </div>
+                            </div>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">Documento Word</span>
+                            </div>
+                            <h3>HTML y CSS</h3>
+                            <p>Investigación sobre color, tipografía e iconografía en HTML y CSS.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/investigaciones/Investigacion_CSS_HTML.docx" target="_blank" rel="noopener">Abrir documento</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <div class="project-placeholder">
+                                <div>
+                                    <span class="eyebrow">INVESTIGACIÓN 02</span><br>
+                                    Lenguajes Backend
+                                </div>
+                            </div>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">Documento Word</span>
+                            </div>
+                            <h3>Lenguajes Backend</h3>
+                            <p>Investigación sobre lenguajes de programación utilizados en el backend.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/investigaciones/Investigacion_Lenguajes_Backend_Programacion_Web.docx" target="_blank" rel="noopener">Abrir documento</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <div class="project-placeholder">
+                                <div>
+                                    <span class="eyebrow">INVESTIGACIÓN 03</span><br>
+                                    Alternativas a GitHub
+                                </div>
+                            </div>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">Documento Word</span>
+                            </div>
+                            <h3>Alternativas a GitHub</h3>
+                            <p>Investigación sobre plataformas alternativas para alojar repositorios.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/investigaciones/web.docx" target="_blank" rel="noopener">Abrir documento</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 05 INFORMES -->
+        <section id="unidad-informes" class="section-tint rounded-4 p-4 p-lg-5 mb-5">
+            <div class="section-heading">
+                <span class="eyebrow">05 · Documentación</span>
+                <h2>Informes y documentación</h2>
+                <p>Informes y actividades documentadas en formato PDF.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <iframe src="./trabajos/informes/AUDITORIA%20HTML.pdf#toolbar=0&navpanes=0" title="Vista previa de auditoría HTML" loading="lazy"></iframe>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">Auditoría</span>
+                                <span class="tag">PDF</span>
+                            </div>
+                            <h3>Auditoría HTML</h3>
+                            <p>Auditoría HTML de la página de Mercado Libre Bolivia.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/informes/AUDITORIA%20HTML.pdf" target="_blank" rel="noopener">Ver PDF</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <iframe src="./trabajos/informes/INVESTIGACION%20SOBRE%20SERVIDORES.pdf#toolbar=0&navpanes=0" title="Vista previa de investigación sobre servidores" loading="lazy"></iframe>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">Servidores</span>
+                                <span class="tag">PDF</span>
+                            </div>
+                            <h3>Investigación sobre servidores</h3>
+                            <p>Documento de investigación sobre servidores.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/informes/INVESTIGACION%20SOBRE%20SERVIDORES.pdf" target="_blank" rel="noopener">Ver PDF</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <iframe src="./trabajos/informes/Informe%20Hosting%20Compartido%20y%20Dedicado1%201.pdf#toolbar=0&navpanes=0" title="Vista previa del informe de hosting" loading="lazy"></iframe>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">Hosting</span>
+                                <span class="tag">PDF</span>
+                            </div>
+                            <h3>Hosting compartido y dedicado</h3>
+                            <p>Informe sobre características y diferencias de los tipos de hosting.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/informes/Informe%20Hosting%20Compartido%20y%20Dedicado1%201.pdf" target="_blank" rel="noopener">Ver PDF</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <iframe src="./trabajos/informes/Tarea%20de%20programacion%20web%20i.pdf#toolbar=0&navpanes=0" title="Vista previa de práctica de Ping" loading="lazy"></iframe>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">Conectividad</span>
+                                <span class="tag">PDF</span>
+                            </div>
+                            <h3>Práctica de Ping</h3>
+                            <p>Investigación práctica de conectividad mediante comandos ping.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/informes/Tarea%20de%20programacion%20web%20i.pdf" target="_blank" rel="noopener">Ver PDF</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <iframe src="./trabajos/informes/INFORME.pdf#toolbar=0&navpanes=0" title="Vista previa del informe complementario" loading="lazy"></iframe>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">Informe</span>
+                                <span class="tag">PDF</span>
+                            </div>
+                            <h3>Informe complementario</h3>
+                            <p>Documento adicional presentado durante la asignatura.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/informes/INFORME.pdf" target="_blank" rel="noopener">Ver PDF</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 06 INFOGRAFÍAS -->
+        <section class="mb-5">
+            <div class="section-heading">
+                <span class="eyebrow">06 · Recursos visuales</span>
+                <h2>Infografías y mapas mentales</h2>
+                <p>Material visual de apoyo elaborado para los temas de la materia.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <iframe src="./trabajos/infografias/Infograf%C3%ADa%20Hosting%20Compartido%20y%20Dedicado%202.pdf#toolbar=0&navpanes=0" title="Vista previa de infografía sobre hosting" loading="lazy"></iframe>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">Infografía</span>
+                                <span class="tag">Hosting</span>
+                            </div>
+                            <h3>Hosting compartido y dedicado</h3>
+                            <p>Material visual sobre las modalidades de alojamiento web.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/infografias/Infograf%C3%ADa%20Hosting%20Compartido%20y%20Dedicado%202.pdf" target="_blank" rel="noopener">Ver PDF</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-xl-4">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <iframe src="./trabajos/infografias/Mapas%20mentales%20-%20Consumo%20de%20APIs.pdf#toolbar=0&navpanes=0" title="Vista previa del mapa mental de consumo de APIs" loading="lazy"></iframe>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">Mapa mental</span>
+                                <span class="tag">APIs</span>
+                            </div>
+                            <h3>Consumo de APIs</h3>
+                            <p>Mapa mental sobre el consumo de APIs.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/infografias/Mapas%20mentales%20-%20Consumo%20de%20APIs.pdf" target="_blank" rel="noopener">Ver PDF</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 07 PROYECTOS -->
+        <section id="unidad-proyectos" class="mb-5">
+            <div class="section-heading">
+                <span class="eyebrow">07 · Aplicación práctica</span>
+                <h2>Proyectos web</h2>
+                <p>Proyectos desarrollados y recopilados durante la asignatura.</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-xl-6">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <iframe src="./trabajos/proyectos/proyecto-servicios-main/index.html" title="Vista previa de AUREUM" loading="lazy"></iframe>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                            <h3>AUREUM · Experiencias privadas</h3>
+                            <p>Proyecto colaborativo de desarrollo web con páginas de servicios e interacciones.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/proyectos/proyecto-servicios-main/index.html" target="_blank" rel="noopener">Abrir proyecto</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-xl-6">
+                    <article class="activity-card">
+                        <div class="activity-image">
+                            <iframe src="./trabajos/proyectos/PROYECTO_WEB_UNI-main/index.html" title="Vista previa del proyecto web universitario" loading="lazy"></iframe>
+                        </div>
+                        <div class="activity-body">
+                            <div class="activity-meta">
+                                <span class="tag">Proyecto web</span>
+                                <span class="tag">HTML</span>
+                            </div>
+                            <h3>Proyecto web universitario</h3>
+                            <p>Proyecto web incluido entre los materiales de la asignatura. Corresponde al mismo proyecto que el portafolio Santiago Jiménez.</p>
+                            <div class="activity-actions">
+                                <a href="./trabajos/proyectos/PROYECTO_WEB_UNI-main/index.html" target="_blank" rel="noopener">Abrir proyecto</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+</section>
+</main>
+
+<footer class="footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+        <span>Programación Web I · Gestión 2-2026 · Matías Gonzales</span>
+        <a href="../index.html">Volver al inicio</a>
+    </div>
+</footer>
+
+<script src="../assets/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

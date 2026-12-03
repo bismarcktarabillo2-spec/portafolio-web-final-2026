@@ -1,0 +1,2 @@
+/* Adaptación local de la estructura del ejemplo Product de Bootstrap 5.3 */
+.flex-md-equal{display:block}@media(min-width:768px){.flex-md-equal{display:flex}}.product-panel{position:relative}

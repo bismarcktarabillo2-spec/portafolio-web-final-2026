@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--etiqueta -->
+    <style>
+        table {
+            color: red;
+            background-color: orange;
+            border-collapse: collapse;
+        }
+        input {
+            color: white;
+            background-color: purple;
+        }
+ 
+        #poema1 {
+            color: white;
+            background-color: red;
+        }
+        .poema2 {
+            color: white;
+            background-color: green;
+        }
+        #selector1 {
+            color: red;
+            background-color: yellow;
+        }
+        #selector2 {
+            color: white;
+            background-color: blue;
+        }
+          form {
+            border: 2px solid black;
+            background-color: beige;
+            width: 300px;
+            padding: 15px;
+        }
+ 
+ 
+    </style>
+</head>
+<body>
+    <!--css en el html-->
+    <!--usando el atributo style-->
+    <!--usnado la etiqueta style-->
+    <h2 style="color: white; background-color: red;">
+        Incluyendo CSS al HTML</h2>
+    <h3 style="color: white; background-color: purple;">
+         Tablas de Poemas</h3>
+    <table border="1" style="color: orange; background-color: yellow;">
+        <tr>
+            <td>Poema</td>
+            <td>Selector</td>
+        </tr>
+        <tr>
+            <td id="poema1">
+                    Ayer soñé que veía
+                    a Dios y que Dios hablaba;
+                    y soñé que Dios me oía…
+                    Después soñé que soñaba.
+            </td>
+            <td id="selector1">Selector por id (poema1)</td>
+        </tr>
+         <tr>
+            <td class="poema2">
+                Para fugarnos de la tierra
+un libro es el mejor bajel;
+y se viaja mejor en el poema
+que en el más brioso y rápido corcel.
+Aun el más pobre puede hacerlo,
+nada por ello ha de pagar:
+el alma en el transporte de su sueño
+se nutre sólo de silencio y paz.
+            </td>
+            <td id="selector2">Selector por clase (poema2)</td>
+        </tr>
+    </table>
+    <br>
+    <table border="1" style="color: white; background-color: blue;">
+        <tr>
+            <td>1</td>
+              <td>2</td>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>2</td>
+        </tr>
+    </table>
+    <br>
+    <input type="button" value="Boton 1" style="color: white; background-color: violet;">
+    <input type="button" value="Boton 2" style="color: white; background-color: purple;">
+    <br>
+ 
+    <h3>Formulario</h3>
+ 
+    <form>
+ 
+        <label for="nombre">Nombre:</label>
+        <br>
+ 
+        <input
+            type="text"
+            id="nombre"
+            placeholder="Escribe tu nombre">
+ 
+        <br><br>
+ 
+        <label for="correo">Correo:</label>
+        <br>
+ 
+        <input
+            type="email"
+            id="correo"
+            class="correo"
+            placeholder="Escribe tu correo">
+ 
+        <br><br>
+ 
+        <label for="comentario">Comentario:</label>
+        <br>
+ 
+        <textarea
+            id="comentario"
+            rows="5"
+            cols="35"
+            placeholder="Escribe un comentario">
+        </textarea>
+ 
+        <br><br>
+ 
+        <input type="submit" value="Enviar">
+ 
+    </form>
+ 
+    <br>
+ 
+</body>
+</html>

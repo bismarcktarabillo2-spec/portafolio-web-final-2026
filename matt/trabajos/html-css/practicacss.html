@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        /* Selector por etiqueta */
+        table {
+            background-color: chartreuse;
+        }
+
+        input {
+            color: crimson;
+            background-color: darksalmon;
+        }
+
+        /* Selector por identificador */
+        #titulo1 {
+            background-color: cornflowerblue;
+            color: white;
+        }
+
+        #titulo2 {
+            background-color: cornflowerblue;
+            color: white;
+        }
+
+        #poema1 {
+            color: white;
+            background-color: gray;
+        }
+
+        #selector1 {
+            color: white;
+            background-color: gray;
+        }
+
+        /* Selector por clase */
+        .segundopoema {
+            background-color: teal;
+            color: white;
+        }
+
+        .clase {
+            background-color: teal;
+            color: white;
+        }
+
+        #nombre {
+            background-color: lightblue;
+            color: black;
+            border: 2px solid blue;
+        }
+
+        .correo {
+            background-color: lightgreen;
+            color: black;
+            border: 2px solid green;
+        }
+        textarea {
+            background-color: lightyellow;
+            color: darkblue;
+            border: 2px solid orange;
+        }
+
+        form {
+            background-color: #eeeeee;
+            padding: 20px;
+            width: 350px;
+            border: 2px solid black;
+        }
+
+        label {
+            color: darkblue;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- CSS en el HTML -->
+    <!--
+        1: utilizando el atributo style
+    -->
+
+    <h2 style="color:rgb(214, 207, 209); background-color: rgb(255, 115, 0);">
+        Incluyendo CSS al HTML
+    </h2>
+
+    <h3 style="color:white; background-color:blue;">
+        Tabla de poemas
+    </h3>
+
+    <table border="1">
+        <tr>
+            <td id="titulo1">
+                POEMA
+            </td>
+
+            <td id="titulo2">
+                SELECTOR
+            </td>
+        </tr>
+
+        <tr>
+            <td id="poema1">
+                Deletreos de armonía
+                que ensaya inexperta mano.
+                Hastío. Cacofonía
+                del sempiterno piano
+                que yo de niño escuchaba
+                soñando... no sé con qué,
+                con algo que no llegaba,
+                todo lo que ya se fue.
+            </td>
+
+            <td id="selector1">
+                Selector por id (poema1)
+            </td>
+        </tr>
+
+        <tr>
+            <td class="segundopoema">
+                Por una mirada, un mundo;
+                por una sonrisa, un cielo;
+                por un beso… ¡Yo no sé
+                qué te diera por un beso!
+            </td>
+
+            <td class="clase">
+                Selector por clases (segundopoema)
+            </td>
+        </tr>
+    </table>
+
+    <br>
+
+    <h3>Formulario</h3>
+
+    <form>
+
+        <label for="nombre">Nombre:</label>
+        <br>
+
+        <input
+            type="text"
+            id="nombre"
+            placeholder="Escribe tu nombre">
+
+        <br><br>
+
+        <label for="correo">Correo:</label>
+        <br>
+
+        <input
+            type="email"
+            id="correo"
+            class="correo"
+            placeholder="Escribe tu correo">
+
+        <br><br>
+
+        <label for="comentario">Comentario:</label>
+        <br>
+
+        <textarea
+            id="comentario"
+            rows="5"
+            cols="35"
+            placeholder="Escribe un comentario">
+        </textarea>
+
+        <br><br>
+
+        <input type="submit" value="Enviar">
+
+    </form>
+
+    <br>
+
+    <input type="button" value="Boton Ejemplo">
+    <input type="button" value="Boton Ejemplo">
+
+</body>
+
+</html>

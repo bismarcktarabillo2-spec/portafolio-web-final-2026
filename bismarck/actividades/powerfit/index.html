@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PowerFit | Gimnasio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #101410;
+            color: #f4f4f4;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #080b08;
+            padding: 20px 8%;
+            border-bottom: 2px solid #a3ff12;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h1 {
+            color: #a3ff12;
+            font-size: 2rem;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #a3ff12;
+        }
+
+        .hero {
+            padding: 75px 8%;
+            background: linear-gradient(120deg, #1c2a1b, #101410);
+        }
+
+        .hero h2 {
+            color: #a3ff12;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin-bottom: 25px;
+        }
+
+        .boton {
+            display: inline-block;
+            background: #a3ff12;
+            color: #101410;
+            border: none;
+            border-radius: 6px;
+            padding: 12px 18px;
+            margin: 6px 6px 6px 0;
+            font-weight: bold;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .boton:hover {
+            background: #c5ff73;
+        }
+
+        .contenedor {
+            padding: 50px 8%;
+        }
+
+        .contenedor > h2 {
+            color: #a3ff12;
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .introduccion {
+            color: #c4cbbf;
+            margin-bottom: 25px;
+        }
+
+        .tarjetas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+        }
+
+        .ejercicio,
+        .plan {
+            background: #202820;
+            border: 2px solid #354035;
+            border-radius: 12px;
+            padding: 24px;
+            transition: border-color 0.2s, transform 0.2s;
+        }
+
+        .ejercicio:hover,
+        .plan:hover {
+            transform: translateY(-4px);
+        }
+
+        .ejercicio h3,
+        .plan h3 {
+            color: #a3ff12;
+            margin-bottom: 12px;
+        }
+
+        .ejercicio p {
+            margin-bottom: 8px;
+        }
+
+        .precio {
+            color: #a3ff12;
+            font-size: 1.7rem;
+            font-weight: bold;
+            margin: 12px 0;
+        }
+
+        .plan ul {
+            padding-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        .demostracion {
+            background: #192019;
+            border: 1px solid #354035;
+            border-radius: 12px;
+            padding: 25px;
+            margin-top: 25px;
+        }
+
+        .demostracion h3 {
+            margin: 15px 0 10px;
+        }
+
+        label {
+            display: inline-block;
+            margin: 8px 12px 8px 0;
+            cursor: pointer;
+        }
+
+        input[type="radio"] {
+            accent-color: #a3ff12;
+            margin-right: 5px;
+        }
+
+        #resultado {
+            color: #a3ff12;
+            font-weight: bold;
+            margin-top: 18px;
+            overflow-wrap: anywhere;
+        }
+
+        footer {
+            background: #080b08;
+            text-align: center;
+            padding: 25px;
+            color: #b8c0b5;
+            border-top: 1px solid #354035;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .hero {
+                padding-top: 50px;
+                padding-bottom: 50px;
+            }
+
+            .contenedor {
+                padding: 35px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1 id="titulo">POWERFIT</h1>
+
+        <nav aria-label="Navegación principal">
+            <a href="#inicio">Inicio</a>
+            <a href="#rutinas">Rutinas</a>
+            <a href="#planes">Planes</a>
+            <a href="#selectores">Demostración</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <h2>SUPERA TUS LÍMITES</h2>
+
+            <p>
+                Bienvenido a PowerFit, tu espacio para entrenar,
+                desarrollar fuerza y construir hábitos saludables.
+                ¡Tu mejor versión comienza hoy!
+            </p>
+
+            <a href="#rutinas" class="boton">Descubrir rutinas</a>
+            <button type="button" class="boton" id="btnTitulo">
+                Cambiar título
+            </button>
+        </section>
+
+        <section class="contenedor" id="rutinas">
+            <h2>Nuestras rutinas</h2>
+            <p class="introduccion">
+                Encuentra una actividad que se adapte a tus objetivos.
+            </p>
+
+            <div class="tarjetas">
+                <article class="ejercicio">
+                    <h3>Entrenamiento de fuerza</h3>
+                    <p>Ejercicios para desarrollar fuerza muscular.</p>
+                    <p><strong>Nivel:</strong> Intermedio</p>
+                </article>
+
+                <article class="ejercicio">
+                    <h3>Cardio</h3>
+                    <p>Actividades para mejorar la resistencia física.</p>
+                    <p><strong>Nivel:</strong> Principiante</p>
+                </article>
+
+                <article class="ejercicio">
+                    <h3>Entrenamiento funcional</h3>
+                    <p>Movimientos para trabajar la coordinación.</p>
+                    <p><strong>Nivel:</strong> Intermedio</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="contenedor" id="planes">
+            <h2>Planes de entrenamiento</h2>
+            <p class="introduccion">
+                Ejemplos de planes para organizar tus entrenamientos.
+            </p>
+
+            <div class="tarjetas">
+                <article class="plan">
+                    <h3>Plan básico</h3>
+                    <p class="precio">Bs 150 / mes</p>
+                    <ul>
+                        <li>Acceso al área de pesas</li>
+                        <li>Rutinas generales</li>
+                        <li>Entrenamiento individual</li>
+                    </ul>
+                </article>
+
+                <article class="plan">
+                    <h3>Plan completo</h3>
+                    <p class="precio">Bs 220 / mes</p>
+                    <ul>
+                        <li>Área de pesas y cardio</li>
+                        <li>Rutinas personalizadas</li>
+                        <li>Seguimiento de objetivos</li>
+                    </ul>
+                </article>
+
+                <article class="plan">
+                    <h3>Plan premium</h3>
+                    <p class="precio">Bs 300 / mes</p>
+                    <ul>
+                        <li>Acceso a todas las áreas</li>
+                        <li>Orientación personalizada</li>
+                        <li>Seguimiento de progreso</li>
+                    </ul>
+                </article>
+            </div>
+
+            
+        </section>
+
+        <section class="contenedor" id="selectores">
+            <h2>Prueba nuestra página</h2>
+
+            <p class="introduccion">
+                Explora las funciones interactivas y descubre cómo
+                responde la página a tus acciones.
+            </p>
+
+            <div class="demostracion">
+                <h3>Personaliza la experiencia</h3>
+
+                <button type="button" class="boton" id="btnClase">
+                    Destacar rutinas
+                </button>
+
+                <button type="button" class="boton" id="btnEtiqueta">
+                    Contar párrafos
+                </button>
+
+                <h3>¿Cuál es tu objetivo de entrenamiento?</h3>
+
+                <form id="formulario">
+                    <label>
+                        <input type="radio" name="objetivo"
+                               value="Ganar masa muscular">
+                        Ganar masa muscular
+                    </label>
+
+                    <label>
+                        <input type="radio" name="objetivo"
+                               value="Perder grasa">
+                        Perder grasa
+                    </label>
+
+                    <label>
+                        <input type="radio" name="objetivo"
+                               value="Mejorar resistencia">
+                        Mejorar resistencia
+                    </label>
+
+                    <br>
+
+                    <button type="submit" class="boton">
+                        Guardar mi objetivo
+                    </button>
+                </form>
+
+                <p id="resultado" aria-live="polite">
+                    ¡Bienvenido! Elige una opción para comenzar.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>PowerFit © 2026 | Proyecto educativo de JavaScript</p>
+        <p>Entrena con constancia, avanza a tu ritmo.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

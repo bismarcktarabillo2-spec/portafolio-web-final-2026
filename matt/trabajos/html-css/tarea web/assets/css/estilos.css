@@ -1,0 +1,169 @@
+:root {
+    --coffee: #41281e;
+    --cream: #f3e8d5;
+    --ink: #31251f
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    background: #faf7f1;
+    color: var(--ink);
+    font-family: system-ui, -apple-system, 'Segoe UI', sans-serif
+}
+
+.site-header {
+    background: #261b17
+}
+
+.site-header a {
+    color: #f6ead9;
+    text-decoration: none;
+    font-size: .91rem
+}
+
+.site-header a:hover {
+    color: #d9b48b
+}
+
+.brand {
+    font-size: 1.4rem !important;
+    font-weight: 800;
+    letter-spacing: .12em
+}
+
+.hero {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(115deg, rgba(31, 19, 15, .88), rgba(59, 36, 24, .65)), url('../img/portada.svg') center/cover;
+    color: #fff;
+    border-radius: 5px
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    line-height: 1.05
+}
+
+.eyebrow {
+    font-size: .75rem;
+    letter-spacing: .23em;
+    font-weight: 800;
+    color: #f1cba5
+}
+
+.eyebrow.dark {
+    color: #936c48
+}
+
+.btn-cream {
+    background: #f1dfc2;
+    border-color: #f1dfc2;
+    color: #35231a
+}
+
+.btn-cream:hover {
+    background: #dfc39c;
+    border-color: #dfc39c
+}
+
+.section-heading h2,
+.story h2,
+.closing h2 {
+    font-family: Georgia, serif
+}
+
+.product-panel {
+    width: 100%;
+    min-height: 510px;
+    border-radius: 6px
+}
+
+.product-panel h2 {
+    font-family: Georgia, serif;
+    font-weight: 700
+}
+
+.panel-brown {
+    background: #6b4330;
+    color: white
+}
+
+.panel-cream {
+    background: #eee0cb;
+    color: #3a291e
+}
+
+.panel-sage {
+    background: #c8d0bc;
+    color: #25352a
+}
+
+.panel-dark {
+    background: #302520;
+    color: white
+}
+
+.product-photo {
+    display: block;
+    width: 80%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 21px 21px 0 0
+}
+
+.story {
+    background: #f1e9dc;
+    margin: 28px 0
+}
+
+.closing {
+    background: #4b3025;
+    color: white;
+    border-radius: 5px
+}
+
+footer a {
+    color: #6b4330;
+    text-decoration: none
+}
+
+footer a:hover {
+    text-decoration: underline
+}
+
+@media(min-width:768px) {
+    .flex-md-equal>* {
+        flex: 1
+    }
+
+    .hero {
+        min-height: 620px
+    }
+}
+
+@media(max-width:767px) {
+    .hero {
+        min-height: 520px
+    }
+
+    .product-panel {
+        margin-bottom: 16px
+    }
+
+    .product-photo {
+        height: 260px
+    }
+
+    .site-header nav {
+        justify-content: center !important
+    }
+}

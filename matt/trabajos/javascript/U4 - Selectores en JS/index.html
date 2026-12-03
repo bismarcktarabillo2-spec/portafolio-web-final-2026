@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>TechStore | Tu próxima actualización</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="topbar">⚡ ENVÍO GRATIS EN COMPRAS DESDE BS 800 <span>· Tecnología que inspira</span></div>
+    <header class="nav"><a class="brand" href="#inicio">TECH<span>STORE</span><small>®</small></a>
+        <nav><a href="#inicio">Inicio</a><a href="#catalogo">Catálogo</a><a href="#experiencia">Experiencia</a><a
+                href="#laboratorio">Laboratorio DOM</a></nav>
+        <div class="nav-actions"><button class="cart-trigger" id="cartTrigger" aria-label="Abrir carrito">🛍️ <span
+                    id="cartCount">0</span></button></div>
+    </header>
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-copy">
+                <div class="eyebrow">● NUEVA COLECCIÓN / 2026</div>
+                <h1 id="tituloPrincipal">El futuro está <em>en tus manos.</em></h1>
+                <p>Equipos de alto rendimiento, accesorios premium y tecnología para transformar tu día a día.</p>
+                <div class="hero-actions"><a class="btn primary" href="#catalogo">Explorar colección ↗</a><a
+                        class="btn outline" href="#laboratorio">Ver selectores JS →</a></div>
+                <div class="hero-stats">
+                    <div><b>08+</b><span>Productos</span></div>
+                    <div><b>100%</b><span>Inspiración tech</span></div>
+                    <div><b>24/7</b><span>Explora online</span></div>
+                </div>
+            </div>
+            <div class="hero-art">
+                <div class="orb"></div><img
+                    src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=1100&q=85"
+                    alt="Reloj inteligente sobre fondo oscuro">
+                <div class="floating">✦ TECNOLOGÍA SIN LÍMITES</div>
+            </div>
+        </section>
+        <section class="benefits">
+            <div>✧ <strong>Diseño premium</strong><small>Seleccionado para ti</small></div>
+            <div>◇ <strong>Innovación diaria</strong><small>Productos destacados</small></div>
+            <div>↗ <strong>Compra sencilla</strong><small>Carrito interactivo</small></div>
+        </section>
+        <section class="section" id="catalogo">
+            <div class="section-head">
+                <div><span class="overline">/ COLECCIÓN DESTACADA</span>
+                    <h2>Encuentra tu próximo <em>favorito.</em></h2>
+                    <p>Una selección de tecnología para trabajar, crear y disfrutar.</p>
+                </div>
+                <div class="catalog-tools"><input id="searchInput" type="search" placeholder="⌕  Buscar producto..."
+                        aria-label="Buscar producto"><select id="sortSelect" aria-label="Ordenar">
+                        <option value="default">Destacados</option>
+                        <option value="asc">Menor precio</option>
+                        <option value="desc">Mayor precio</option>
+                    </select></div>
+            </div>
+            <div class="filters" id="filters"><button class="chip active" data-category="Todos">Todos</button><button
+                    class="chip" data-category="Computación">Computación</button><button class="chip"
+                    data-category="Audio">Audio</button><button class="chip"
+                    data-category="Accesorios">Accesorios</button><button class="chip"
+                    data-category="Móviles">Móviles</button></div>
+            <div class="product-grid" id="productGrid"></div>
+            <p id="emptyState" class="empty" hidden>No encontramos productos para esa búsqueda.</p>
+        </section>
+        <section class="feature" id="experiencia">
+            <div class="feature-image"></div>
+            <div class="feature-copy"><span class="overline">/ MÁS QUE TECNOLOGÍA</span>
+                <h2>Diseñado para quienes <em>van más allá.</em></h2>
+                <p>Descubre accesorios y dispositivos pensados para potenciar tus ideas, tus estudios y tus proyectos.
+                </p><a class="btn primary" href="#catalogo">Descubrir productos ↗</a>
+            </div>
+        </section>
+        <section class="section lab" id="laboratorio"><span class="overline">/ UNIDAD 4 · JAVASCRIPT</span>
+            <h2>Laboratorio <em>DOM.</em></h2>
+            <p>Prueba en vivo los cuatro métodos de selección solicitados en la investigación. Cada botón ejecuta una
+                función distinta.</p>
+            <div class="lab-grid">
+                <article class="lab-card"><span>01 / ID</span>
+                    <h3>getElementById()</h3>
+                    <p>Selecciona un elemento único por su identificador y modifica el título principal.</p><button
+                        class="btn small" id="changeTitle">Cambiar título ↗</button>
+                </article>
+                <article class="lab-card"><span>02 / CLASE</span>
+                    <h3>getElementsByClassName()</h3>
+                    <p>Selecciona todas las tarjetas de productos y alterna su estilo destacado.</p><button
+                        class="btn small" id="highlightCards">Destacar tarjetas ↗</button>
+                </article>
+                <article class="lab-card"><span>03 / ETIQUETA</span>
+                    <h3>getElementsByTagName()</h3>
+                    <p>Selecciona todos los párrafos y modifica su color temporalmente.</p><button class="btn small"
+                        id="changeParagraphs">Cambiar párrafos ↗</button>
+                </article>
+                <article class="lab-card"><span>04 / NOMBRE</span>
+                    <h3>getElementsByName()</h3>
+                    <p>Lee la opción elegida en un grupo de controles con el mismo atributo name.</p>
+                    <div class="radio-options"><label><input type="radio" name="preferencia" value="Computación">
+                            Computación</label><label><input type="radio" name="preferencia" value="Audio">
+                            Audio</label><label><input type="radio" name="preferencia" value="Accesorios">
+                            Accesorios</label></div><button class="btn small" id="showPreference">Confirmar elección
+                        ↗</button>
+                    <div class="result" id="resultado" aria-live="polite"></div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div><a class="brand" href="#inicio">TECH<span>STORE</span></a>
+            <p>Una experiencia de tecnología y aprendizaje web.</p>
+        </div>
+        <div><strong>EXPLORA</strong><a href="#catalogo">Catálogo</a><a href="#experiencia">Nosotros</a><a
+                href="#laboratorio">Selectores JS</a></div>
+        <div><strong>PROYECTO ACADÉMICO</strong>
+            <p>Programación Web I<br>Unidad 4 · Selectores en JavaScript</p>
+        </div>
+        <div class="copyright">© 2026 TechStore · Proyecto demostrativo. Precios ilustrativos, no constituye una tienda
+            real.</div>
+    </footer>
+    <div class="overlay" id="overlay" hidden></div>
+    <aside class="cart" id="cart" aria-label="Carrito">
+        <div class="cart-header">
+            <h2>Tu carrito <span id="cartCountSide">(0)</span></h2><button id="closeCart"
+                aria-label="Cerrar carrito">✕</button>
+        </div>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="total"><span>Total</span><strong id="cartTotal">Bs 0</strong></div>
+            <p>Demostración académica: no se procesan pagos.</p><button class="btn primary checkout"
+                id="checkout">Finalizar pedido ↗</button>
+        </div>
+    </aside>
+    <div class="toast" id="toast" role="status"></div>
+</body>
+
+</html>

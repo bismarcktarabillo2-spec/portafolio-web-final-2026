@@ -1,0 +1,84 @@
+/*aqui colocamos puras reglas css
+utilizamos selectores para aplicar reglas css al html*/
+#titulo1{
+    color:green;
+    background-color:beige;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:22px;
+    font-style: oblique;
+    font-weight: bold;
+}
+
+.titulo2{
+    color:green;
+    background-color:beige;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:22px;
+    font-style: oblique;
+    font-weight: bold;
+}
+
+#img1{
+    background-color: green;
+}
+
+.descripcion1{
+    color:beige;
+    background-color:green;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:18px;
+    font-style: oblique;
+    font-weight: bolder;
+}
+
+#img2{
+    background-color: green;
+}
+
+.descripcion2{
+    color:beige;
+    background-color:green;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:18px;
+    font-style: oblique;
+    font-weight: bolder;
+}
+
+#img3{
+    background-color: green;
+}
+
+.descripcion3{
+    color:beige;
+    background-color:green;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:18px;
+    font-style: oblique;
+    font-weight: bolder;
+}
+
+#img4{
+    background-color: green;
+}
+
+.descripcion4{
+    color:beige;
+    background-color:green;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:18px;
+    font-style: oblique;
+    font-weight: bolder;
+}
+
+#img5{
+    background-color: green;
+}
+
+.descripcion5{
+    color:beige;
+    background-color:green;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:18px;
+    font-style: oblique;
+    font-weight: bolder;
+}

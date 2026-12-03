@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color, tipografía e iconografía</title>
+
+  <!-- Fuentes utilizadas en los ejemplos -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Fredoka:wght@400;600;700&family=Pacifico&display=swap" rel="stylesheet">
+
+  <!-- Archivo CSS separado -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+  <header class="portada">
+    <p class="etiqueta">Ejemplos de HTML y CSS</p>
+    <h1>Diseño visual para la web</h1>
+    <p>
+      Una página para observar cómo se utilizan el color,
+      la tipografía, los iconos y las imágenes.
+    </p>
+  </header>
+
+  <main>
+    <!-- SECCIÓN 1: COLOR -->
+    <section class="seccion" id="color">
+      <h2>Uso del color</h2>
+      <p>
+        El color permite destacar elementos, separar secciones
+        y crear una identidad visual. CSS controla los colores
+        del texto, los fondos y los bordes.
+      </p>
+
+      <div class="muestras">
+        <div class="muestra verde-oscuro">
+          <strong>Verde oscuro</strong>
+          <span>#163A2D</span>
+        </div>
+
+        <div class="muestra verde-medio">
+          <strong>Verde medio</strong>
+          <span>#3F7052</span>
+        </div>
+
+        <div class="muestra beige">
+          <strong>Beige</strong>
+          <span>#F2E6C9</span>
+        </div>
+      </div>
+
+      <div class="ejemplo-color">
+        <h3>Un mensaje destacado</h3>
+        <p>
+          Aquí se combina un fondo verde con letras beige.
+          El contraste ayuda a distinguir el contenido.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: TIPOGRAFÍA -->
+    <section class="seccion" id="tipografia">
+      <h2>Uso de la tipografía</h2>
+      <p>
+        La tipografía define la apariencia del texto. CSS permite
+        cambiar la familia de letra, el tamaño, el grosor y el
+        espacio entre líneas.
+      </p>
+
+      <div class="tipografias">
+        <article class="tarjeta-tipo">
+          <small>Ejemplo 1 · Fredoka</small>
+          <h3 class="texto-fredoka">Aprender puede ser divertido</h3>
+          <p>
+            Sus formas redondeadas le dan un aspecto amigable.
+            Aquí se utiliza en un título.
+          </p>
+        </article>
+
+        <article class="tarjeta-tipo">
+          <small>Ejemplo 2 · Bungee</small>
+          <h3 class="texto-bungee">CREA TU ESTILO</h3>
+          <p>
+            Sus letras gruesas llaman la atención, por eso
+            funcionan mejor en textos cortos.
+          </p>
+        </article>
+
+        <article class="tarjeta-tipo">
+          <small>Ejemplo 3 · Pacifico</small>
+          <h3 class="texto-pacifico">Un toque creativo</h3>
+          <p>
+            Imita la escritura a mano y permite mostrar
+            un estilo diferente.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: ICONOGRAFÍA -->
+    <section class="seccion" id="iconografia">
+      <h2>Uso de la iconografía</h2>
+      <p>
+        Los iconos son símbolos que representan acciones o ideas.
+        Estos tres ejemplos están dibujados con SVG dentro del HTML.
+      </p>
+
+      <div class="iconos">
+        <article class="tarjeta-icono">
+          <svg viewBox="0 0 24 24" role="img" aria-label="Icono de una hoja">
+            <path d="M20 4C11 4 5 7 5 14a6 6 0 0 0 6 6c7 0 10-6 9-16Z"></path>
+            <path d="M4 21c3-5 7-8 12-11"></path>
+          </svg>
+          <h3>Naturaleza</h3>
+          <p>La hoja representa el cuidado del medioambiente.</p>
+        </article>
+
+        <article class="tarjeta-icono">
+          <svg viewBox="0 0 24 24" role="img" aria-label="Icono de una estrella">
+            <path d="m12 2 3 6 7 .9-5 4.9 1.2 7L12 17.5l-6.2 3.3 1.2-7-5-4.9L9 8Z"></path>
+          </svg>
+          <h3>Destacado</h3>
+          <p>La estrella señala algo importante o favorito.</p>
+        </article>
+
+        <article class="tarjeta-icono">
+          <svg viewBox="0 0 24 24" role="img" aria-label="Icono de búsqueda">
+            <circle cx="10.5" cy="10.5" r="6.5"></circle>
+            <path d="m16 16 5 5"></path>
+          </svg>
+          <h3>Buscar</h3>
+          <p>La lupa representa la acción de buscar contenido.</p>
+        </article>
+      </div>
+
+      <h3 class="subtitulo">Imágenes dentro de HTML</h3>
+      <p>
+        Además de los iconos SVG, la etiqueta
+        <code>&lt;img&gt;</code> permite insertar fotografías.
+        El atributo <code>alt</code> describe lo que aparece en ellas.
+      </p>
+
+      <div class="galeria">
+        <figure>
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Landscape_of_a_wild_forest.jpg?width=800"
+            alt="Paisaje de un bosque silvestre"
+          >
+          <figcaption>
+            Imagen de un bosque incorporada con la etiqueta img.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/The_top_of_a_leaf.jpg?width=800"
+            alt="Vista cercana de una hoja"
+          >
+          <figcaption>
+            Imagen de una hoja con una descripción en alt.
+          </figcaption>
+        </figure>
+      </div>
+
+      <p class="creditos">
+        Fuentes de las fotografías:
+        <a href="https://commons.wikimedia.org/wiki/File:Landscape_of_a_wild_forest.jpg">
+          bosque
+        </a>
+        y
+        <a href="https://commons.wikimedia.org/wiki/File:The_top_of_a_leaf.jpg">
+          hoja
+        </a>
+        en Wikimedia Commons.
+      </p>
+    </section>
+  </main>
+
+ 
+</body>
+</html>
